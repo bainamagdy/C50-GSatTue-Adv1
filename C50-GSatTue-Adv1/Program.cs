@@ -105,6 +105,22 @@ namespace C50_GSatTue_Adv1
              */
             #endregion
 
+            #region Q16
+            //Q16: What is contravariance? Explain the 'in' keyword.
+            //Contravariance allows you to use a less derived (more general/base) type than originally specified for a generic type parameter.
+            //The 'in' keyword marks a generic type parameter as contravariant in interfaces and delegates (not classes or structs).
+            //Example:
+            /*
+             * public interface IConsumer<in T>
+             * {
+             *     void Consume(T item);
+             * }
+             *
+             * IConsumer<object> objectConsumer = ...;
+             * IConsumer<string> stringConsumer = objectConsumer; // Allowed because of 'in'
+             */
+            #endregion
+
 
         }
         //an example
