@@ -79,6 +79,17 @@ namespace C50_GSatTue_Adv1
 
             #endregion
 
+            #region Q13
+            //Q13: What does the 'default' keyword do in generics?
+            //The 'default(T) keyword returns the default value for type T:
+            // - Reference types (class, interface, string, etc.): returns null
+            // - Numeric value types (int, double, etc.): returns 0
+            // - bool: returns false
+            // - char: returns '\0'
+            // - Nullable value types (e.g. int?): returns null
+            // - Structs: returns an instance with all fields set to their own default values
+            #endregion
+
 
         }
         //an example
