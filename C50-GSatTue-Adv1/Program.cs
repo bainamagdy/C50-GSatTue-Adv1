@@ -128,6 +128,11 @@ namespace C50_GSatTue_Adv1
             // - Direction: covariance preserves the inheritance direction; contravariance reverses it.
             #endregion
 
+            #region Q18
+            //Q18: How do static members work in generic types?
+            //Static members in generic types belong to each constructed generic type separately, not to all generic types.
+            #endregion
+
 
         }
         //an example
