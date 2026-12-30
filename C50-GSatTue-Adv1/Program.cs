@@ -90,6 +90,21 @@ namespace C50_GSatTue_Adv1
             // - Structs: returns an instance with all fields set to their own default values
             #endregion
 
+            #region Q15
+            //Q15: What is covariance? Explain the 'out' keyword.
+            //Covariance allows you to use a more derived (more specific) type than originally specified for a generic type parameter.
+            //Example:
+            /*
+             * public interface IProducer<out T>
+             * {
+             *     T Produce();
+             * }
+             *
+             * IProducer<string> stringProducer = ...;
+             * IProducer<object> objectProducer = stringProducer; // Allowed because of 'out'
+             */
+            #endregion
+
 
         }
         //an example
