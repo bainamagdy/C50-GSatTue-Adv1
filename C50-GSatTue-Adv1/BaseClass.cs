@@ -14,4 +14,18 @@ namespace C50_GSatTue_Adv1
     {
 
     }
+    #region Q12
+    //Q12: How do you apply multiple constraints? Write an example.
+    /*
+     *    public class BaseClass
+    {
+        public int Id { get; set; }
+    }
+    public class ChildClass<T> where T: BaseClass,IInterface,new()
+    {
+
+    }
+     */
+
+    #endregion
 }
