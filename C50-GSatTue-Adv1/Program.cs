@@ -54,6 +54,23 @@ namespace C50_GSatTue_Adv1
             #endregion
 
 
+            #region Q10
+            //Q10: What is the interface constraint? Write an example.
+            //T must implement specific interface 
+            //an example 
+            /*
+             *    public static T FindMax<T>(List<T> items) where T : IComparable<T>
+        {
+            if(items !=null) return items.Max();
+            throw new ArgumentException();
+
+
+        }
+             */
+
+            #endregion
+
+
 
         }
         //an example
