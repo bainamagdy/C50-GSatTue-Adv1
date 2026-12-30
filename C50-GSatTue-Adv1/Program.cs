@@ -30,6 +30,14 @@ namespace C50_GSatTue_Adv1
             //T must be vlaue type  an example Where T: struct
             #endregion
 
+            #region Q8
+
+            //Q8: What is the 'class' constraint? Write an example.
+            //T must be class type 
+
+
+            #endregion
+
 
         }
         //an example
@@ -38,6 +46,13 @@ namespace C50_GSatTue_Adv1
             (num1, num2) = (num2, num1);
 
         }
+        //an example of Q8
+        /*
+         * public static void Swap<T>(ref T num1, ref T num2) where T : Class
+            {
+            (num1, num2) = (num2, num1);
+
+        }*/
         public static T FindMax<T>(List<T> items) where T : IComparable<T>
         {
             if(items !=null) return items.Max();
