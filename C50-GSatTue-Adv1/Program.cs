@@ -133,6 +133,21 @@ namespace C50_GSatTue_Adv1
             //Static members in generic types belong to each constructed generic type separately, not to all generic types.
             #endregion
 
+            #region Q19
+            //Q19: How can you inherit from a generic class?
+            //You can inherit from a generic class by specifying the type parameter when inheriting from it.
+            //You can also inherit while keeping the class generic:
+            /*
+             * public class BaseGeneric<T> { }
+             *
+             * // 1. Specifying the type parameter:
+             * public class IntChild : BaseGeneric<int> { }
+             *
+             * // 2. Keeping the class generic:
+             * public class GenericChild<T> : BaseGeneric<T> { }
+             */
+            #endregion
+
 
         }
         //an example
