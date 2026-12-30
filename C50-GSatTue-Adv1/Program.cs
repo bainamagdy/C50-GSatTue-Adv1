@@ -25,10 +25,15 @@ namespace C50_GSatTue_Adv1
 
 
             #endregion
+            #region Q7
+            //What is the 'struct' constraint? Write an example
+            //T must be vlaue type  an example Where T: struct
+            #endregion
 
 
         }
-        public static void  Swap<T>(ref T num1, ref T num2)
+        //an example
+        public static void Swap<T>(ref T num1, ref T num2) where T : struct
             {
             (num1, num2) = (num2, num1);
 
