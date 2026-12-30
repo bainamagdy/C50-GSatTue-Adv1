@@ -1,4 +1,5 @@
-﻿using System.Diagnostics.Metrics;
+﻿using System.Diagnostics.CodeAnalysis;
+using System.Diagnostics.Metrics;
 
 namespace C50_GSatTue_Adv1
 {
@@ -37,6 +38,21 @@ namespace C50_GSatTue_Adv1
 
 
             #endregion
+
+            #region Q9
+            //Q9: What is the 'new()' constraint? Write an example.
+            //T must have a public parameterless constructor 
+            //an example 
+            /*
+             *  public static void Swap<T>(ref T num1, ref T num2) where T : new()
+            {
+            (num1, num2) = (num2, num1);
+
+        }
+             */
+
+            #endregion
+
 
 
         }
