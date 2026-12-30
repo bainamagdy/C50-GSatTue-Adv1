@@ -121,6 +121,13 @@ namespace C50_GSatTue_Adv1
              */
             #endregion
 
+            #region Q17
+            //Q17: What is the difference between covariance and contravariance?
+            // - Covariance (out): uses a more derived type (e.g., IEnumerable<string> -> IEnumerable<object>); T is only for output (return types).
+            // - Contravariance (in): uses a less derived/base type (e.g., IComparer<object> -> IComparer<string>); T is only for input (method parameters).
+            // - Direction: covariance preserves the inheritance direction; contravariance reverses it.
+            #endregion
+
 
         }
         //an example
