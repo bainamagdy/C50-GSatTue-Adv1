@@ -33,5 +33,12 @@ namespace C50_GSatTue_Adv1
             (num1, num2) = (num2, num1);
 
         }
+        public static T FindMax<T>(List<T> items) where T : IComparable<T>
+        {
+            if(items !=null) return items.Max();
+            throw new ArgumentException();
+
+
+        }
     } 
 }
