@@ -15,10 +15,23 @@ namespace C50_GSatTue_Adv1
 
             #endregion
             #region Q2
+            //What is a generic method? 
+            //A generic method is a method that accepts a type parameter that is specified when the method is called, not when the method is defined.
+            int x = 10;
+            int y = 40;
+            Swap<int>(ref x,ref  y);
+            Console.WriteLine(x);
+            Console.WriteLine(y);
+
 
             #endregion
 
 
         }
-    }
+        public static void  Swap<T>(ref T num1, ref T num2)
+            {
+            (num1, num2) = (num2, num1);
+
+        }
+    } 
 }
