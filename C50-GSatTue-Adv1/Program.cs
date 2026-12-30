@@ -34,14 +34,14 @@ namespace C50_GSatTue_Adv1
             #region Q8
 
             //Q8: What is the 'class' constraint? Write an example.
-            //T must be class type 
+            //T must be class type ,allow only refrence types
 
 
             #endregion
 
             #region Q9
             //Q9: What is the 'new()' constraint? Write an example.
-            //T must have a public parameterless constructor 
+            //T must have a public parameterless constructor ,allow creatin of new T inside the generic type
             //an example 
             /*
              *  public static void Swap<T>(ref T num1, ref T num2) where T : new()
@@ -70,6 +70,14 @@ namespace C50_GSatTue_Adv1
 
             #endregion
 
+
+            #region Q11
+            //Q11: What is the base class constraint? Write an example.
+            // T or its drived types must inherit from base class
+
+
+
+            #endregion
 
 
         }
